@@ -36,3 +36,14 @@ ENV/
 
 # OS
 .DS_Store
+# Experiment venv and logs
+.venv/
+experiment.log
+
+# Large regenerable simulation outputs (>400MB total; rebuild via run_all.py)
+stock_prediction_project/experiments/simulation_results/*_simulations.csv
+stock_prediction_project/experiments/model_comparisons/parameter_comparison.csv
+stock_prediction_project/experiments/model_comparisons/*_config_metrics.csv
+
+# Keep report charts tracked despite global *.png rule
+!stock_prediction_project/reports/charts/*.png
