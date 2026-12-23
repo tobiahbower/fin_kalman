@@ -45,5 +45,10 @@ stock_prediction_project/experiments/simulation_results/*_simulations.csv
 stock_prediction_project/experiments/model_comparisons/parameter_comparison.csv
 stock_prediction_project/experiments/model_comparisons/*_config_metrics.csv
 
+# Generated data and analysis outputs (regenerable via run_all.py)
+stock_prediction_project/data/
+stock_prediction_project/experiments/model_comparisons/
+stock_prediction_project/portfolio_analysis/
+
 # Keep report charts tracked despite global *.png rule
 !stock_prediction_project/reports/charts/*.png
